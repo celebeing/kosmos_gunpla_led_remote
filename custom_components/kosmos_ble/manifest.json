@@ -1,0 +1,28 @@
+{
+  "domain": "kosmos_ble",
+  "name": "KOSMOS Strike Freedom BLE",
+  "after_dependencies": [
+    "frontend",
+    "tuya_ble"
+  ],
+  "bluetooth": [
+    {
+      "local_name": "kosmo",
+      "service_data_uuid": "0000fd50-0000-1000-8000-00805f9b34fb",
+      "connectable": true
+    }
+  ],
+  "codeowners": [
+    "@celebeing"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth"
+  ],
+  "documentation": "https://github.com/celebeing/kosmos_gunpla_led_remote",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/celebeing/kosmos_gunpla_led_remote/issues",
+  "requirements": [],
+  "version": "0.5.1"
+}

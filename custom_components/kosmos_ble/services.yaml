@@ -1,0 +1,72 @@
+apply:
+  target:
+    entity:
+      integration: kosmos_ble
+      domain: light
+  fields:
+    design:
+      required: true
+      selector:
+        object:
+save:
+  target:
+    entity:
+      integration: kosmos_ble
+      domain: light
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+    design:
+      required: true
+      selector:
+        object:
+delete:
+  target:
+    entity:
+      integration: kosmos_ble
+      domain: light
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+cycle:
+  target:
+    entity:
+      integration: kosmos_ble
+      domain: light
+  fields:
+    names:
+      required: true
+      selector:
+        text:
+          multiple: true
+studio:
+  target:
+    entity:
+      integration: kosmos_ble
+      domain: light
+  fields:
+    action:
+      required: true
+      selector:
+        select:
+          options:
+            - favorite
+            - keep_eyes
+            - tune
+            - save_playlist
+            - delete_playlist
+            - select_playlist
+            - start
+            - stop
+            - restore
+            - music
+    name:
+      selector:
+        text:
+    value:
+      selector:
+        object:

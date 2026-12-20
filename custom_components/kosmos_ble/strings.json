@@ -1,0 +1,100 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "KOSMOS BLE",
+        "data": {
+          "address": "Controller"
+        }
+      },
+      "confirm": {
+        "title": "Strike Freedom",
+        "description": "Confirm that {address} is your Strike Freedom controller. Local credentials enable controls. Without them only diagnostics are available."
+      }
+    },
+    "abort": {
+      "already_configured": "Controller already configured.",
+      "not_supported": "Unsupported Bluetooth advertisement.",
+      "no_devices_found": "No KOSMOS controller visible. Close the phone app and check the Bluetooth proxy."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "description": "Use a previously authorized Local Tuya BLE entry for this MAC. Leave the profile blank for read-only observation. Only enter verified datapoints.",
+        "data": {
+          "use_transport": "Use Local Tuya BLE",
+          "profile": "Mapping (JSON)"
+        }
+      },
+      "native": {
+        "title": "KOSMOS controls",
+        "description": "The sidebar page is shared by all enabled KOSMOS controllers. Entity controls remain available independently.",
+        "data": {
+          "sidebar": "Show KOSMOS in the sidebar",
+          "startup_seconds": "Startup animation duration (seconds)"
+        }
+      }
+    },
+    "error": {
+      "no_transport": "No Local Tuya BLE entry for this MAC.",
+      "invalid_profile": "Invalid datapoint mapping."
+    }
+  },
+  "services": {
+    "apply": {
+      "name": "Apply design",
+      "description": "Replace the controller palette or play an animation.",
+      "fields": {
+        "design": {
+          "name": "Palette or animation"
+        }
+      }
+    },
+    "save": {
+      "name": "Save design",
+      "description": "Store or replace a named effect in Home Assistant.",
+      "fields": {
+        "name": {
+          "name": "Design name"
+        },
+        "design": {
+          "name": "Palette or animation"
+        }
+      }
+    },
+    "delete": {
+      "name": "Delete design",
+      "description": "Remove a named effect from Home Assistant.",
+      "fields": {
+        "name": {
+          "name": "Design name"
+        }
+      }
+    },
+    "cycle": {
+      "name": "Start animation cycle",
+      "description": "Replace the controller cycle and start playback.",
+      "fields": {
+        "names": {
+          "name": "One to three animation names in order"
+        }
+      }
+    },
+    "studio": {
+      "name": "Control studio",
+      "description": "Manage favorites, animation settings, music and server playlists.",
+      "fields": {
+        "action": {
+          "name": "Action"
+        },
+        "name": {
+          "name": "Design or playlist"
+        },
+        "value": {
+          "name": "Settings"
+        }
+      }
+    }
+  }
+}

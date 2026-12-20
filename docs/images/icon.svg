@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect x="4" y="4" width="248" height="248" rx="60" fill="#101925"/>
+  <g id="wing">
+    <path d="M22 51L115 96V124L38 85Z" fill="#64ffe0"/>
+    <path d="M34 102L115 141V164L47 132Z" fill="#28d4ef"/>
+    <path d="M49 149L115 181V203L63 178Z" fill="#6697ff"/>
+  </g>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#wing" transform="translate(256 0) scale(-1 1)"/>
+  <path d="M128 37L135 54L152 61L135 68L128 85L121 68L104 61L121 54Z" fill="#fff"/>
+</svg>

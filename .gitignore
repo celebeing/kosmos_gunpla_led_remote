@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+ref/
+local/
+*.private.json
+/NOTES.md
+/PANEL.md
+/.claude/settings.local.json
+.env
+.env.*
+*.apk
+*.pcap*
+*.btsnoop
+credentials.json
+/kosmos_ble/
